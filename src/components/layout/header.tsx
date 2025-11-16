@@ -45,11 +45,11 @@ export function Header() {
         animate={{ y: 0 }}
         transition={{ duration: 0.5 }}
       >
-        <nav className="container mx-auto flex items-center justify-between px-4 py-4">
+        <nav className="container mx-auto flex items-center justify-between py-4 md:py-5 lg:py-6">
           {/* Logo */}
           <Link href="/" className="z-50">
             <motion.div
-              className="font-heading text-2xl font-bold tracking-tight"
+              className="font-heading text-xl font-bold tracking-tight md:text-2xl lg:text-3xl"
               whileHover={{ scale: 1.05 }}
             >
               <span className={scrolled ? "text-black" : "text-white"}>
@@ -59,12 +59,12 @@ export function Header() {
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden items-center gap-8 lg:flex">
+          <div className="hidden items-center gap-6 lg:flex xl:gap-8">
             {navigation.slice(0, 6).map((item) => (
               <Link
                 key={item.name}
                 href={item.href}
-                className={`text-sm font-medium transition-colors hover:text-accent ${
+                className={`text-sm font-medium transition-colors hover:text-accent lg:text-base ${
                   scrolled ? "text-gray-700" : "text-white"
                 }`}
               >
@@ -139,25 +139,27 @@ export function Header() {
               exit={{ opacity: 0, height: 0 }}
               transition={{ duration: 0.3 }}
             >
-              <div className="border-t border-gray-200 bg-white px-4 py-6">
-                <div className="flex flex-col space-y-4">
-                  {navigation.map((item) => (
+              <div className="border-t border-gray-200 bg-white py-6">
+                <div className="container">
+                  <div className="flex flex-col space-y-4">
+                    {navigation.map((item) => (
+                      <Link
+                        key={item.name}
+                        href={item.href}
+                        className="text-base font-medium text-gray-700 transition-colors hover:text-accent"
+                        onClick={() => setMobileMenuOpen(false)}
+                      >
+                        {item.name}
+                      </Link>
+                    ))}
                     <Link
-                      key={item.name}
-                      href={item.href}
+                      href="/account"
                       className="text-base font-medium text-gray-700 transition-colors hover:text-accent"
                       onClick={() => setMobileMenuOpen(false)}
                     >
-                      {item.name}
+                      Il Mio Account
                     </Link>
-                  ))}
-                  <Link
-                    href="/account"
-                    className="text-base font-medium text-gray-700 transition-colors hover:text-accent"
-                    onClick={() => setMobileMenuOpen(false)}
-                  >
-                    Il Mio Account
-                  </Link>
+                  </div>
                 </div>
               </div>
             </motion.div>

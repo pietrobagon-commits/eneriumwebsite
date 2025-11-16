@@ -104,8 +104,17 @@
   --ease-out-expo: cubic-bezier(0.19, 1, 0.22, 1);
 
   /* Spacing */
-  --container-padding: 1rem;
-  --section-spacing: 5rem;
+  --container-padding-mobile: 1.25rem;
+  --container-padding-tablet: 2rem;
+  --container-padding-desktop: 3rem;
+  --section-spacing-mobile: 3rem;
+  --section-spacing-tablet: 4rem;
+  --section-spacing-desktop: 6rem;
+  --gap-xs: 0.5rem;
+  --gap-sm: 1rem;
+  --gap-md: 1.5rem;
+  --gap-lg: 2rem;
+  --gap-xl: 3rem;
 }
 
 /* Dark Mode */
@@ -172,13 +181,109 @@ body {
 /* Utility Classes */
 .container {
   width: 100%;
-  max-width: 1280px;
+  max-width: 1440px;
   margin: 0 auto;
-  padding: 0 var(--container-padding);
+  padding-left: var(--container-padding-mobile);
+  padding-right: var(--container-padding-mobile);
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding-left: var(--container-padding-tablet);
+    padding-right: var(--container-padding-tablet);
+  }
+}
+
+@media (min-width: 1024px) {
+  .container {
+    padding-left: var(--container-padding-desktop);
+    padding-right: var(--container-padding-desktop);
+  }
 }
 
 .section {
-  padding: var(--section-spacing) 0;
+  padding-top: var(--section-spacing-mobile);
+  padding-bottom: var(--section-spacing-mobile);
+}
+
+@media (min-width: 768px) {
+  .section {
+    padding-top: var(--section-spacing-tablet);
+    padding-bottom: var(--section-spacing-tablet);
+  }
+}
+
+@media (min-width: 1024px) {
+  .section {
+    padding-top: var(--section-spacing-desktop);
+    padding-bottom: var(--section-spacing-desktop);
+  }
+}
+
+/* Typography Utilities */
+.heading-xl {
+  font-size: 2.5rem;
+  line-height: 1.1;
+  font-weight: 700;
+}
+
+@media (min-width: 768px) {
+  .heading-xl {
+    font-size: 3.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .heading-xl {
+    font-size: 4.5rem;
+  }
+}
+
+.heading-lg {
+  font-size: 2rem;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+@media (min-width: 768px) {
+  .heading-lg {
+    font-size: 2.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .heading-lg {
+    font-size: 3rem;
+  }
+}
+
+.heading-md {
+  font-size: 1.5rem;
+  line-height: 1.3;
+  font-weight: 700;
+}
+
+@media (min-width: 768px) {
+  .heading-md {
+    font-size: 1.75rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .heading-md {
+    font-size: 2rem;
+  }
+}
+
+.text-responsive {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+@media (min-width: 768px) {
+  .text-responsive {
+    font-size: 1.125rem;
+  }
 }
 
 /* Animations */

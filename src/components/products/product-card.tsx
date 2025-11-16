@@ -121,7 +121,7 @@ export function ProductCard({ product, index = 0 }: ProductCardProps) {
           </div>
 
           {/* Content */}
-          <div className="p-4">
+          <div className="p-4 md:p-5 lg:p-6">
             {/* Product Line Badge */}
             <Badge
               className={`mb-2 ${getProductLineBadge(product.line)}`}
@@ -130,12 +130,12 @@ export function ProductCard({ product, index = 0 }: ProductCardProps) {
             </Badge>
 
             {/* Product Name */}
-            <h3 className="mb-2 font-heading text-lg font-bold leading-tight text-black transition-colors group-hover:text-accent">
+            <h3 className="mb-2 font-heading text-base font-bold leading-tight text-black transition-colors group-hover:text-accent md:text-lg lg:text-xl">
               {product.name}
             </h3>
 
             {/* Short Description */}
-            <p className="mb-3 line-clamp-2 text-sm text-gray-600">
+            <p className="mb-3 line-clamp-2 text-xs text-gray-600 md:text-sm">
               {product.shortDescription}
             </p>
 
@@ -160,11 +160,11 @@ export function ProductCard({ product, index = 0 }: ProductCardProps) {
 
             {/* Price */}
             <div className="flex items-baseline gap-2">
-              <span className="font-heading text-2xl font-bold text-black">
+              <span className="font-heading text-xl font-bold text-black md:text-2xl">
                 {formatPrice(defaultVariant.price)}
               </span>
               {hasDiscount && (
-                <span className="text-sm text-gray-500 line-through">
+                <span className="text-xs text-gray-500 line-through md:text-sm">
                   {formatPrice(defaultVariant.originalPrice!)}
                 </span>
               )}
