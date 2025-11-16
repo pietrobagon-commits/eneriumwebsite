@@ -33,7 +33,7 @@ export function HeroSection() {
       </div>
 
       {/* Content */}
-      <div className="container relative z-20 px-4 py-20 text-center">
+      <div className="container relative z-20 py-20 text-center md:py-24 lg:py-32">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
@@ -41,23 +41,23 @@ export function HeroSection() {
         >
           {/* Tagline */}
           <motion.div
-            className="mb-8 flex items-center justify-center gap-4 font-heading text-lg font-bold tracking-widest text-accent md:text-2xl"
+            className="mb-6 flex flex-wrap items-center justify-center gap-2 font-heading text-sm font-bold tracking-widest text-accent sm:gap-4 sm:text-base md:mb-8 md:text-lg lg:text-xl"
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.2 }}
           >
-            <span className="h-px w-12 bg-accent"></span>
+            <span className="hidden h-px w-8 bg-accent sm:block md:w-12"></span>
             <span>REBUILD</span>
             <span className="text-white">.</span>
             <span>RELOAD</span>
             <span className="text-white">.</span>
             <span>REVIVE</span>
-            <span className="h-px w-12 bg-accent"></span>
+            <span className="hidden h-px w-8 bg-accent sm:block md:w-12"></span>
           </motion.div>
 
           {/* Main Headline */}
           <motion.h1
-            className="mb-6 font-heading text-5xl font-bold leading-tight text-white md:text-7xl lg:text-8xl"
+            className="mb-6 font-heading text-4xl font-bold leading-tight text-white sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl"
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.4 }}
@@ -67,13 +67,13 @@ export function HeroSection() {
 
           {/* Subtitle */}
           <motion.p
-            className="mx-auto mb-12 max-w-2xl text-lg text-gray-300 md:text-xl"
+            className="mx-auto mb-8 max-w-3xl px-4 text-base text-gray-300 sm:text-lg md:mb-12 md:px-0 md:text-xl lg:text-2xl"
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.6 }}
           >
             Integratori Premium con Ingredienti Brevettati
-            <br className="hidden md:block" />
+            <br className="hidden sm:block" />
             Formulazioni Scientificamente Avanzate per Atleti d&apos;Élite
           </motion.p>
 
@@ -98,26 +98,26 @@ export function HeroSection() {
 
           {/* Trust Indicators */}
           <motion.div
-            className="mt-16 flex flex-wrap items-center justify-center gap-8 text-sm text-gray-400"
+            className="mt-12 flex flex-wrap items-center justify-center gap-4 px-4 text-xs text-gray-400 sm:gap-6 md:mt-16 md:text-sm lg:gap-8"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.8, delay: 1 }}
           >
             <div className="flex items-center gap-2">
-              <div className="h-2 w-2 rounded-full bg-success"></div>
-              <span>Ingredienti Brevettati</span>
+              <div className="h-2 w-2 flex-shrink-0 rounded-full bg-success"></div>
+              <span className="whitespace-nowrap">Ingredienti Brevettati</span>
             </div>
             <div className="flex items-center gap-2">
-              <div className="h-2 w-2 rounded-full bg-success"></div>
-              <span>Made in Italy</span>
+              <div className="h-2 w-2 flex-shrink-0 rounded-full bg-success"></div>
+              <span className="whitespace-nowrap">Made in Italy</span>
             </div>
             <div className="flex items-center gap-2">
-              <div className="h-2 w-2 rounded-full bg-success"></div>
-              <span>Lab Tested</span>
+              <div className="h-2 w-2 flex-shrink-0 rounded-full bg-success"></div>
+              <span className="whitespace-nowrap">Lab Tested</span>
             </div>
             <div className="flex items-center gap-2">
-              <div className="h-2 w-2 rounded-full bg-success"></div>
-              <span>Spedizione 24/48h</span>
+              <div className="h-2 w-2 flex-shrink-0 rounded-full bg-success"></div>
+              <span className="whitespace-nowrap">Spedizione 24/48h</span>
             </div>
           </motion.div>
         </motion.div>

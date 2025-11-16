@@ -12,12 +12,12 @@ export function FeaturedProductsSection() {
   return (
     <section className="section bg-white">
       <div className="container">
-        <div className="mb-16 flex items-end justify-between">
+        <div className="mb-12 flex items-end justify-between md:mb-16">
           <div>
-            <h2 className="mb-4 font-heading text-4xl font-bold md:text-5xl">
+            <h2 className="mb-3 font-heading text-3xl font-bold md:mb-4 md:text-4xl lg:text-5xl">
               Prodotti in Evidenza
             </h2>
-            <p className="max-w-2xl text-lg text-gray-600">
+            <p className="max-w-2xl text-base text-gray-600 md:text-lg">
               I nostri best-seller scelti da migliaia di atleti
             </p>
           </div>
